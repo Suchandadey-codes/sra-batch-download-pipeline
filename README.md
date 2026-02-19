@@ -3,31 +3,31 @@
 
 This repository contains a simple Bash pipeline to:
 
-Download SRA datasets using prefetch
+1. Download SRA datasets using prefetch
 
-Convert .sra files to FASTQ format
+2. Convert .sra files to FASTQ format
 
-Compress FASTQ files
+3. Compress FASTQ files
 
-Maintain logs for each sample
+4. Maintain logs for each sample
 
 This project is designed for large-scale NGS data processing and automation.
 
 ⚙️ Requirements
 
-Linux environment
+1. Linux environment
 
-SRA Toolkit installed
+2. SRA Toolkit installed
 https://github.com/ncbi/sra-tools
 
-Check installation:
+3. Check installation:
 
 prefetch --version
 fasterq-dump --version
 
 📂 Input File Format
 
-Create a file (e.g., SRR_ID.txt) with one SRA ID per line:
+1. Create a file (e.g., SRR_ID.txt) with one SRA ID per line:
 
 SRR12345678
 SRR12345679
